@@ -1,0 +1,5 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Sodfa.Api/Sodfa.Api.csproj" />
+  </Folder>
+</Solution>
