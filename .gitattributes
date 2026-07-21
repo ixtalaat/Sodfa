@@ -1,0 +1,15 @@
+* text=auto
+
+*.cs text diff=csharp
+*.ts text
+*.html text
+*.css text
+*.scss text
+*.json text
+*.md text
+
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
